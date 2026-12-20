@@ -1,0 +1,17 @@
+# One row per edition of ROSS. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2011	1	ics	May 31, 2011	Tucson, Arizona, USA	https://doi.org/10.1145/1988796
+2	2012	2	ics	June 29, 2012	Venice, Italy	https://doi.org/10.1145/2318916
+3	2013	3	ics	June 10, 2013	Eugene, Oregon, USA	https://doi.org/10.1145/2491661
+4	2014	4	ics	June 10, 2014	Munich, Germany	https://doi.org/10.1145/2612262
+5	2015	5	hpdc	June 16, 2015	Portland, Oregon, USA	https://doi.org/10.1145/2768405
+6	2016	6	hpdc	June 1, 2016	Kyoto, Japan	https://doi.org/10.1145/2931088
+7	2017	7	hpdc	June 27, 2017	Washington, DC, USA	https://doi.org/10.1145/3095770
+8	2018	8	hpdc	June 12, 2018	Tempe, Arizona, USA	https://dl.acm.org/citation.cfm?id=3217189
+9	2019	9	hpdc	June 25, 2019	Phoenix, Arizona, USA	https://doi.org/10.1145/3322789
+10	2020	10	sc	November 13, 2020	online (SC20, planned for Atlanta, Georgia, USA)	https://doi.org/10.1109/ROSS51935.2020
+11	2021	11	sc	November 15, 2021	online (SC21, St. Louis, Missouri, USA)	https://sc21.supercomputing.org/proceedings/workshops/workshop_sessions.html
+12	2022	12	sc	November 13, 2022	Dallas, Texas, USA	https://doi.org/10.1109/ROSS56639.2022
+13	2023	13	sc	November 12, 2023	Denver, Colorado, USA	https://sc23.supercomputing.org/proceedings/workshops/workshop_sessions.html
+14	2025	14	sc	November 2025	St. Louis, Missouri, USA	https://sc25.supercomputing.org/proceedings/workshops/workshop_sessions.html
+15	2026	15	sc	November 15, 2026	Chicago, Illinois, USA	

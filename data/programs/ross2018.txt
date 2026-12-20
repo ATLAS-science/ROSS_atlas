@@ -1,0 +1,10 @@
+# ROSS 2018 (8th ROSS), held with HPDC 2018
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Data Management, In-Situ Workflows and Extreme Scales | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+How to Make Profit: Exploiting Fluctuating Electricity Prices with Albatross, A Runtime System for Heterogeneous HPC Clusters | Timo Hönig {Timo Hönig Dblphfxbaigi}; Christopher Eibel {Christopher Eibel Dblpefxbaiha}; Adam Wagenhäuser {Adam Wagenhäuser Dblpcdcxaahi}; Maximilian Wagner {Maximilian Wagner Dblpajxiggi}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Is the Heap Manager Important to Many Cores? | Ye Liu {Ye Liu Dblpjgxcgbfyd}; Shinpei Kato {Shinpei Kato Dblpihxhaee}; Masato Edahiro {Masato Edahiro Dblpbcxbdcb}
+An Implementation of Fast memset() Using Hardware Accelerators | Kishore Pusukuri {Kishore Pusukuri Dblpcagxefff}; Rob Gardner {Rob Gardner Dblpihxcifh}; Jared Smolens {Jared Smolens Dblpcagxefcc}
+rmalloc() and rpipe(): a uGNI-based Distributed Remote Memory Allocator and Access Library for One-sided Messaging | Udayanga Wickramasinghe {Udayanga S. Wickramasinghe Dblpbhaxhfbh}; Andrew Lumsdaine {Andrew Lumsdaine Dblpbdxfgg}
+Direct-FUSE: Removing the Middleman for High-Performance FUSE File System Support | Yue Zhu {Yue Zhu Dblpcaxejefyc}; Teng Wang {Teng Wang Dblpejxjyb}; Kathryn Mohror {Kathryn Mohror Dblpafxhhc}; Adam Moody {Adam Moody Dblpbijxbceb}; Kento Sato {Kento Sato Dblphbxdagj}; Muhib Khan {Muhib Khan Dblpcdcxaahj}; Weikuan Yu {Weikuan Yu Dblpfaxbifj}

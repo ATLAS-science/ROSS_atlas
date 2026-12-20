@@ -1,0 +1,10 @@
+# ROSS 2022 (12th ROSS), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages); dblp (conf/ross-ws) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Heterogeneous Serverless Computing | Dejan Milojicic {Dejan Milojicic Dblpfdxhcg}
+@invited Federated Function-as-a-Service to Power Distributed Computing Pipelines | Ian Foster {Ian Foster Dblpfxiantfoster}
+Towards Efficient Oversubscription: On the Cost and Benefit of Event-Based Communication in MPI | Jan Bierbaum {Jan Bierbaum Dblpbiixjcbb}; Maksym Planeta {Maksym Planeta Dblpbiixjcaj}; Hermann Härtig {Hermann Härtig Dblphxhhartig}
+Porting the Kitten Lightweight Kernel Operating System to RISC-V | Nicholas Gordon {Nicholas Gordon Dblpcebxhefc}; Kevin T. Pedretti {Kevin T. Pedretti Dblpjbxbcie}; John R. Lange {John R. Lange Dblpgfxdhea}
+Sequential Task Flow Runtime Model Improvements and Limitations | Yu Pei {Yu Pei Dblphgxidae}; George Bosilca {George Bosilca Dblpddxfgcd}; Jack J. Dongarra {Jack J. Dongarra Dblpdxjackdongarra}
+Toward Efficient Oversubscription: On the Cost and Benefit of Event-Based Communication in MPI | Jan Bierbaum {Jan Bierbaum Dblpbiixjcbb}; Maksym Planeta {Maksym Planeta Dblpbiixjcaj}; Hermann Härtig {Hermann Härtig Dblphxhhartig}

@@ -1,0 +1,9 @@
+# ROSS 2021 (11th ROSS), held with SC 2021
+# source: https://sc21.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited M³: Applying Microkernel-Ideas to Hardware | Nils Asmussen {Nils Asmussen Dblpbgcxhhba}
+@invited HPC On The Cloud: Opportunities to Redesign the Supercomputer | Brian Barrett {Brian Barrett Dblpccxhedd}
+No Coherence? No Problem! Virtual Shared Memory for MPSoCs | Tobias Langer {Tobias Langer Dblpchbxgbbd}; Jonas Rabenstein {Jonas Rabenstein Dblpchbxgege}; Timo Hönig {Timo Hönig Dblphfxbaigi}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Low Overhead Security Isolation using Lightweight Kernels and TEEs | John R. Lange {John R. Lange Dblpgfxdhea}; Nicholas Gordon {Nicholas Gordon Dblpcebxhefc}; Brian Gaines {Brian Gaines Dblpdbfxfjhc}
+The Case for an Interwoven Parallel Hardware/Software Stack | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}; Simone Campanoni {Simone Campanoni Dblpdjxcjbh}; Nikos Hardavellas {Nikos Hardavellas Dblphxnikolaoshardavellas}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}

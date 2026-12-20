@@ -1,0 +1,12 @@
+# ROSS 2017 (7th ROSS), held with HPDC 2017
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Operating and Runtime Systems Challenges for HPC Systems | Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}
+Quantitative Evaluation of Intel PEBS Overhead for Online System-Noise Analysis | Soramichi Akiyama {Soramichi Akiyama Dblpbbhxhhbh}; Takahiro Hirofuchi {Takahiro Hirofuchi Dblpjjxcceg}
+Scheduling Chapel Tasks with Qthreads on Manycore: A Tale of Two Schedulers | Noah Evans {Noah Evans Dblpbgxbabbi}; Stephen L. Olivier {Stephen L. Olivier Dblpcaxcgbj}; Richard F. Barrett {Richard F. Barrett Dblpddxehje}; George Stelle {George Stelle Dblphexbajgd}
+The Effect of Asymmetric Performance on Asynchronous Task Based Runtimes | Debashis Ganguly {Debashis Ganguly Dblpifxjbe}; John R. Lange {John R. Lange Dblpgfxdhea}
+Toward Full Specialization of the HPC Software Stack: Reconciling Application Containers and Lightweight Multi-kernels | Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Rolf Riesen {Rolf Riesen Dblprxrolfriesen}; Robert W. Wisniewski {Robert W. Wisniewski Dblpabxgbdh}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+Jitter-Trace: a low-overhead OS noise tracing tool based on Linux Perf | Nelson Mimura Gonzalez {Nelson Mimura Gonzalez Dblpeaxbacdg}; Alessandro Morari {Alessandro Morari Dblpicxbaaic}; Fabio Checconi {Fabio Checconi Dblpdaxgjjc}
+UNITY: Unified Memory and File Space | Terry R. Jones {Terry R. Jones Dblpbbixfded}; Michael J. Brim {Michael J. Brim Dblpabxidfh}; Geoffroy Vallée {Geoffroy Vallée Dblpacxgbie}; Benjamin Mayer {Benjamin Mayer Dblpbfjxgbei}; Aaron Welch {Aaron Welch Dblpecxiiai}; Tonglin Li {Tonglin Li Dblpfixbbcaf}; Michael Lang {Michael Lang Dblpaaxbghj}; Latchesar Ionkov {Latchesar Ionkov Dblpadxhedg}; Douglas Otstott {Douglas Otstott Dblpbfgxhdij}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Thaleia Dimitra Doudali {Thaleia Dimitra Doudali Dblpcahxfdhj}; Pradeep Fernando {Pradeep Fernando Dblpcgxegad}
+Seastar: A Comprehensive Framework for Telemetry Data in HPC Environments | Ole Weidner {Ole Weidner Dblpijxdhca}; Adam Barker {Adam Barker Dblpcexbjfj}; Malcolm P. Atkinson {Malcolm P. Atkinson Dblpaxmalcolmpatkinson}

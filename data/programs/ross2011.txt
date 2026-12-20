@@ -1,0 +1,15 @@
+# ROSS 2011 (1st ROSS), held with ICS 2011
+# source: Crossref (DOI 10.1145/1988796) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Why nobody should care about operating systems for exascale | Ron Brightwell {Ron Brightwell Dblphixged}
+Design and implementation of parallel file aggregation mechanism | Jun Kato; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+A light-weight virtual machine monitor for Blue Gene/P | Jan Stoess {Jan Stoess Dblpfcxfada}; Jonathan Appavoo {Jonathan Appavoo Dblpdgxcei}; Udo Steinberg {Udo Steinberg Dblpgbxddbi}; Amos Waterland {Amos Waterland Dblpbfxbjgg}; Volkmar Uhlig {Volkmar Uhlig Dblpdhxfbei}; Jens Kehne {Jens Kehne Dblpdfxbbfah}
+Scheduling task parallelism on multi-socket multicore systems | Stephen L. Olivier {Stephen L. Olivier Dblpcaxcgbj}; Allan K. Porterfield {Allan Porterfield Dblphhxfceh}; Kyle B. Wheeler {Kyle B. Wheeler Dblpffxfgfj}; Jan F. Prins {Jan F. Prins Dblppxjanprins}
+Extending and benchmarking the "Big Memory" implementation on Blue Gene/P Linux | Kazutomo Yoshii {Kazutomo Yoshii Dblpdexbeg}; Harish Naik {Harish Naik Dblpgdxhiah}; Chenjie Yu {Chenjie Yu Dblpjjxcbig}; Pete Beckman {Pete Beckman Dblphfxcjii}
+Fault oblivious eXascale whitepaper | Ronald G. Minnich {Ronald G. Minnich Dblpmxronaldminnich}; Curtis L. Janssen {Curtis L. Janssen Dblpfhxeied}; Sriram Krishnamoorthy {Sriram Krishnamoorthy Dblpkxsriramkrishnamoorthy}; Andres Marquez {Andres Marquez Dblpcbxdagd}; Maya Gokhale {Maya B. Gokhale Dblphfxchd}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Eric Van Hensbergen {Eric Van Hensbergen Dblpjbxhch}; Jim McKie {Jim McKie Dblpgaxehdd}; Jonathan Appavoo {Jonathan Appavoo Dblpdgxcei}
+Brasil: basic resource aggregation system infrastructure layer | Eric Van Hensbergen {Eric Van Hensbergen Dblpjbxhch}; Pravin Shinde {Pravin Shinde Dblpagxcb}; Noah Evans {Noah Evans Dblpbgxbabbi}
+A multi-level scalable startup for parallel applications | Abhishek Gupta {Abhishek Gupta Dblpbixgeaeyc}; Gengbin Zheng {Gengbin Zheng Dblpihxgjhb}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Linux kernel co-scheduling for bulk synchronous parallel applications | Terry Jones {Terry Jones Dblpcdxdaje}
+VM-based slack emulation of large-scale systems | Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}; Dorian Arnold {Dorian Arnold Dblpdebxieag}; Kevin Pedretti {Kevin T. Pedretti Dblpjbxbcie}
+FINAL: flexible and scalable composition of file system name spaces | Michael J. Brim {Michael J. Brim Dblpabxidfh}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}; Vic Zandy
