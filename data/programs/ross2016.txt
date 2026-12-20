@@ -1,0 +1,11 @@
+# ROSS 2016 (6th ROSS), held with HPDC 2016
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote A Quest for Unified, Global View Parallel Programming Models for Our Future | Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+GPUrdma: GPU-side library for high performance networking from GPU kernels | Feras Daoud {Feras Daoud Dblpcbjxibeb}; Amir Wated {Amir Wated Dblpbfexajhd}; Mark Silberstein {Mark Silberstein Dblpjexcjjg}
+A Cross-Enclave Composition Mechanism for Exascale System Software | Noah Evans {Noah Evans Dblpbgxbabbi}; Kevin T. Pedretti {Kevin T. Pedretti Dblpjbxbcie}; Brian Kocoloski {Brian Kocoloski Dblpbchxjcba}; John R. Lange {John R. Lange Dblpgfxdhea}; Michael Lang {Michael Lang Dblpaaxbghj}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}
+A Multi-Kernel Survey for High-Performance Computing | Balazs Gerofi {Balazs Gerofi Dblpjcxbaacd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}; Rolf Riesen {Rolf Riesen Dblprxrolfriesen}; Robert W. Wisniewski {Robert W. Wisniewski Dblpabxgbdh}; Yoonho Park {Yoonho Park Dblpfhxbfhe}; Bryan S. Rosenburg {Bryan S. Rosenburg Dblpfexhaba}
+A Scalable Runtime for the ECOSCALE Heterogeneous Exascale Hardware Platform | Paul Harvey {Paul Harvey Dblphhxgigbyc}; Konstantin Bakanov {Konstantin Bakanov Dblpbgdxbhdc}; Ivor T. A. Spence {Ivor T. A. Spence Dblpecxbidd}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
+Decoupled: Low-Effort Noise-Free Execution on Commodity Systems | Adam Lackorzynski {Adam Lackorzynski Dblpiixbehd}; Carsten Weinhold {Carsten Weinhold Dblpabxchhc}; Hermann Härtig {Hermann Härtig Dblphxhhartig}
+HermitCore: A Unikernel for Extreme Scale Computing | Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Jens Breitbart {Jens Breitbart Dblpdjxhedg}

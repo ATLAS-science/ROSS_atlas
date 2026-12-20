@@ -1,0 +1,14 @@
+# ROSS 2013 (3rd ROSS), held with ICS 2013
+# source: dblp (conf/ics) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Characteristics of adaptive runtime systems in HPC | Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Transparently consistent asynchronous shared memory | Hakan Akkan {Hakan Akkan Dblpiixibje}; Latchesar Ionkov {Latchesar Ionkov Dblpadxhedg}; Michael Lang {Michael Lang Dblpaaxbghj}
+Hobbes: composition and virtualization as the foundations of an extreme-scale OS/R | Ron Brightwell {Ron Brightwell Dblphixged}; Ron A. Oldfield {Ron A. Oldfield Dblpbeexcehg}; Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}; David E. Bernholdt {David E. Bernholdt Dblpahxfbhd}
+Data deduplication in a hybrid architecture for improving write performance | Chao Chen {Chao Chen Dblpggxdabj}; Jonathan Bastnagel {Jonathan Bastnagel Dblpbgdxbhgg}; Yong Chen {Yong Chen Dblpghxgdfbyb}
+An early prototype of an autonomic performance environment for exascale | Kevin A. Huck {Kevin A. Huck Dblpcbxdedi}; Sameer Shende {Sameer Shende Dblpfhxgedb}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Hartmut Kaiser {Hartmut Kaiser Dblpgdxgdhj}; Allan Porterfield {Allan Porterfield Dblphhxfceh}; Robert J. Fowler {Rob Fowler Dblpicxdcea}; Ron Brightwell {Ron Brightwell Dblphixged}
+Enabling accurate power profiling of HPC applications on exascale systems | Gokcen Kestor {Gokcen Kestor Dblpjbxjgjb}; Roberto Gioiosa {Roberto Gioiosa Dblpdjxccid}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}
+Evaluating the feasibility of using memory content similarity to improve system resilience | Scott Levy {Scott Levy Dblpbdcxbhbd}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}; Kurt B. Ferreira {Kurt B. Ferreira Dblpjcxdgae}; Aidan P. Thompson {Aidan P. Thompson Dblpbegxcjjc}; Christian R. Trott {Christian R. Trott Dblpicxifhf}
+Memory-conscious collective I/O for extreme scale HPC systems | Yin Lu {Yin Lu Dblpebxfdia}; Yong Chen {Yong Chen Dblpghxgdfbyb}; Yu Zhuang {Yu Zhuang Dblpegxdagc}; Rajeev Thakur {Rajeev Thakur Dblpbjxfdfb}
+Design and implementation of a customizable work stealing scheduler | Jun Nakashima {Jun Nakashima Dblpbcexeabb}; Sho Nakatani {Sho Nakatani Dblpbgdxbhge}; Kenjiro Taura {Kenjiro Taura Dblpecxbhig}
+A gossip-based approach to exascale system services | Philip Soltero {Philip Soltero Dblpjbxjhch}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}; Dorian C. Arnold {Dorian C. Arnold Dblpchxeefa}; Michael Lang {Michael Lang Dblpaaxbghj}

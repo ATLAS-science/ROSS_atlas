@@ -1,0 +1,9 @@
+# ROSS 2025 (14th ROSS), held with SC 2025
+# source: https://sc25.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited State-of-the-Art Communication Software for Supercomputers and Its Applications | Jeff Hammond {Jeff Hammond Dblphhxiaj}
+@invited Multikernel: Kernel-to-Kernel Isolation with Elastic Resource Management | Cong Wang {Cong Wang Dblpbixchhbybe}
+Extending the C++ Execution Control Library to Support Dynamic Parallel Runtime Systems | Ian Henriksen {Ian Henriksen Dblpcefxjaic}; Jan Ciesko {Jan Ciesko Dblpbddxdhdf}; Stephen L. Olivier {Stephen L. Olivier Dblpcaxcgbj}
+Assessing Page Reclamation Mechanisms for Linux | Shaochang Liu {Shaochang Liu Dblpdecxdcbb}; Jie Ren
+Reproducible Performance Evaluation of OpenMP and SYCL Workloads under Noise Injection | Christoffer Persson {Christoffer Persson Dblpecbxcidh}; Mathias Pretot {Mathias Pretot Dblpecbxcgac}; Minyu Cui {Minyu Cui Dblpbjbxgejb}; Miquel Pericas {Miquel Pericas Dblpcjxfddf}

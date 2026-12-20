@@ -1,0 +1,29 @@
+# All ROSS workshops. Each was held together with a bigger conference (host): hpdc = HPDC (ACM International Symposium on High-Performance Parallel and Distributed Computing), sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), ics = ICS (ACM International Conference on Supercomputing).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2011, dates: "May 31, 2011", place: "Tucson, Arizona, USA", web: "https://doi.org/10.1145/1988796", program: "ross2011.txt", checked: true, host: ics}   # 1st ROSS
+- {n: 2, year: 2012, dates: "June 29, 2012", place: "Venice, Italy", web: "https://doi.org/10.1145/2318916", program: "ross2012.txt", checked: true, host: ics}   # 2nd ROSS
+- {n: 3, year: 2013, dates: "June 10, 2013", place: "Eugene, Oregon, USA", web: "https://doi.org/10.1145/2491661", program: "ross2013.txt", checked: true, host: ics}   # 3rd ROSS
+- {n: 4, year: 2014, dates: "June 10, 2014", place: "Munich, Germany", web: "https://doi.org/10.1145/2612262", program: "ross2014.txt", checked: true, host: ics}   # 4th ROSS
+- {n: 5, year: 2015, dates: "June 16, 2015", place: "Portland, Oregon, USA", web: "https://doi.org/10.1145/2768405", program: "ross2015.txt", checked: true, host: hpdc}   # 5th ROSS
+- {n: 6, year: 2016, dates: "June 1, 2016", place: "Kyoto, Japan", web: "https://doi.org/10.1145/2931088", program: "ross2016.txt", checked: true, host: hpdc}   # 6th ROSS
+- {n: 7, year: 2017, dates: "June 27, 2017", place: "Washington, DC, USA", web: "https://doi.org/10.1145/3095770", program: "ross2017.txt", checked: true, host: hpdc}   # 7th ROSS
+- {n: 8, year: 2018, dates: "June 12, 2018", place: "Tempe, Arizona, USA", web: "https://dl.acm.org/citation.cfm?id=3217189", program: "ross2018.txt", checked: true, host: hpdc}   # 8th ROSS
+- {n: 9, year: 2019, dates: "June 25, 2019", place: "Phoenix, Arizona, USA", web: "https://doi.org/10.1145/3322789", program: "ross2019.txt", checked: true, host: hpdc}   # 9th ROSS
+- {n: 10, year: 2020, dates: "November 13, 2020", place: "online (SC20, planned for Atlanta, Georgia, USA)", web: "https://doi.org/10.1109/ROSS51935.2020", program: "ross2020.txt", checked: true, host: sc}   # 10th ROSS
+- {n: 11, year: 2021, dates: "November 15, 2021", place: "online (SC21, St. Louis, Missouri, USA)", web: "https://sc21.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "ross2021.txt", checked: true, host: sc}   # 11th ROSS
+- {n: 12, year: 2022, dates: "November 13, 2022", place: "Dallas, Texas, USA", web: "https://doi.org/10.1109/ROSS56639.2022", program: "ross2022.txt", checked: true, host: sc}   # 12th ROSS
+- {n: 13, year: 2023, dates: "November 12, 2023", place: "Denver, Colorado, USA", web: "https://sc23.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "ross2023.txt", checked: true, host: sc}   # 13th ROSS
+- {n: 14, year: 2025, dates: "November 2025", place: "St. Louis, Missouri, USA", web: "https://sc25.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "ross2025.txt", checked: true, host: sc}   # 14th ROSS
+- {n: 15, year: 2026, dates: "November 15, 2026", place: "Chicago, Illinois, USA", web: "", program: "", checked: false, host: sc}   # 15th ROSS
