@@ -1,107 +1,107 @@
-edition,year,kind,title,people,session,programme
-1,2011,keynote,Why nobody should care about operating systems for exascale,Ron Brightwell,,ross2011.txt
-1,2011,paper,Design and implementation of parallel file aggregation mechanism,Jun Kato; Yutaka Ishikawa,,ross2011.txt
-1,2011,paper,A light-weight virtual machine monitor for Blue Gene/P,Jan Stoess; Jonathan Appavoo; Udo Steinberg; Amos Waterland; Volkmar Uhlig; Jens Kehne,,ross2011.txt
-1,2011,paper,Scheduling task parallelism on multi-socket multicore systems,Stephen L. Olivier; Allan Porterfield; Kyle B. Wheeler; Jan F. Prins,,ross2011.txt
-1,2011,paper,"Extending and benchmarking the ""Big Memory"" implementation on Blue Gene/P Linux",Kazutomo Yoshii; Harish Naik; Chenjie Yu; Pete Beckman,,ross2011.txt
-1,2011,paper,Fault oblivious eXascale whitepaper,Ronald G. Minnich; Curtis L. Janssen; Sriram Krishnamoorthy; Andres Marquez; Maya B. Gokhale; P. Sadayappan; Eric Van Hensbergen; Jim McKie; Jonathan Appavoo,,ross2011.txt
-1,2011,paper,Brasil: basic resource aggregation system infrastructure layer,Eric Van Hensbergen; Pravin Shinde; Noah Evans,,ross2011.txt
-1,2011,paper,A multi-level scalable startup for parallel applications,Abhishek Gupta; Gengbin Zheng; Laxmikant V. Kalé,,ross2011.txt
-1,2011,paper,Linux kernel co-scheduling for bulk synchronous parallel applications,Terry Jones,,ross2011.txt
-1,2011,paper,VM-based slack emulation of large-scale systems,Patrick G. Bridges; Dorian Arnold; Kevin T. Pedretti,,ross2011.txt
-1,2011,paper,FINAL: flexible and scalable composition of file system name spaces,Michael J. Brim; Barton P. Miller; Vic Zandy,,ross2011.txt
-2,2012,keynote,Supercomputing operating systems: a naive view from over the fence,Timothy Roscoe,,ross2012.txt
-2,2012,paper,Stepping towards noiseless Linux environment,Hakan Akkan; Michael Lang; Lorie M. Liebrock,,ross2012.txt
-2,2012,paper,Evaluating operating system vulnerability to memory errors,Kurt B. Ferreira; Kevin T. Pedretti; Ron Brightwell; Patrick G. Bridges; David Fiala; Frank Mueller,,ross2012.txt
-2,2012,paper,I/O threads to reduce checkpoint blocking for an electromagnetics solver on Blue Gene/P and Cray XK6,Jing Fu; Robert Latham; Misun Min; Christopher D. Carothers,,ross2012.txt
-2,2012,paper,Integrated in-system storage architecture for high performance computing,Dries Kimpe; Kathryn Mohror; Adam Moody; Brian Van Essen; Maya B. Gokhale; Robert B. Ross; Bronis R. de Supinski,,ross2012.txt
-2,2012,paper,Better than native: using virtualization to improve compute node performance,Brian Kocoloski; John R. Lange,,ross2012.txt
-2,2012,paper,Optimizing latency and throughput for spawning processes on massively multicore processors,Abhishek Kulkarni; Andrew Lumsdaine; Michael Lang; Latchesar Ionkov,,ross2012.txt
-2,2012,paper,Node-based memory management for scalable NUMA architectures,Stefan Lankes; Thomas Bemmerl; Thomas Roehl; Christian Terboven,,ross2012.txt
-2,2012,paper,A file I/O system for many-core based clusters,Yuki Matsuo; Taku Shimosawa; Yutaka Ishikawa,,ross2012.txt
-2,2012,paper,A design of hybrid operating system for a parallel computer with multi-core and many-core processors,Mikiko Sato; Go Fukazawa; Kiyohiko Nagamine; Ryuichi Sakamoto; Mitaro Namiki; Kazumi Yoshinaga; Yuichi Tsujita; Atsushi Hori; Yutaka Ishikawa,,ross2012.txt
-2,2012,paper,The RAMDISK storage accelerator: a method of accelerating I/O performance on HPC systems using RAMDISKs,Tim Wickberg; Christopher D. Carothers,,ross2012.txt
-3,2013,keynote,Characteristics of adaptive runtime systems in HPC,Laxmikant V. Kalé,,ross2013.txt
-3,2013,paper,Transparently consistent asynchronous shared memory,Hakan Akkan; Latchesar Ionkov; Michael Lang,,ross2013.txt
-3,2013,paper,Hobbes: composition and virtualization as the foundations of an extreme-scale OS/R,Ron Brightwell; Ron A. Oldfield; Arthur B. Maccabe; David E. Bernholdt,,ross2013.txt
-3,2013,paper,Data deduplication in a hybrid architecture for improving write performance,Chao Chen; Jonathan Bastnagel; Yong Chen,,ross2013.txt
-3,2013,paper,An early prototype of an autonomic performance environment for exascale,Kevin A. Huck; Sameer Shende; Allen D. Malony; Hartmut Kaiser; Allan Porterfield; Robert J. Fowler; Ron Brightwell,,ross2013.txt
-3,2013,paper,Enabling accurate power profiling of HPC applications on exascale systems,Gokcen Kestor; Roberto Gioiosa; Darren J. Kerbyson; Adolfy Hoisie,,ross2013.txt
-3,2013,paper,Evaluating the feasibility of using memory content similarity to improve system resilience,Scott Levy; Patrick G. Bridges; Kurt B. Ferreira; Aidan P. Thompson; Christian R. Trott,,ross2013.txt
-3,2013,paper,Memory-conscious collective I/O for extreme scale HPC systems,Yin Lu; Yong Chen; Yu Zhuang; Rajeev Thakur,,ross2013.txt
-3,2013,paper,Design and implementation of a customizable work stealing scheduler,Jun Nakashima; Sho Nakatani; Kenjiro Taura,,ross2013.txt
-3,2013,paper,A gossip-based approach to exascale system services,Philip Soltero; Patrick G. Bridges; Dorian C. Arnold; Michael Lang,,ross2013.txt
-4,2014,keynote,Building blocks for an exa-scale operating system,Hermann Härtig,,ross2014.txt
-4,2014,paper,An evaluation of BitTorrent's performance in HPC environments,Matthew G. F. Dosanjh; Patrick G. Bridges; Suzanne M. Kelly; James H. Laros III; Courtenay T. Vaughan,,ross2014.txt
-4,2014,paper,Automatic SMT threading for OpenMP applications on the Intel Xeon Phi co-processor,Wim Heirman; Trevor E. Carlson; Kenzo Van Craeynest; Ibrahim Hur; Aamer Jaleel; Lieven Eeckhout,,ross2014.txt
-4,2014,paper,Overhead of a decentralized gossip algorithm on the performance of HPC applications,Ely Levy; Amnon Barak; Amnon Shiloh; Matthias Lieber; Carsten Weinhold; Hermann Härtig,,ross2014.txt
-4,2014,paper,Reduction of operating system jitter caused by page reclaim,Yoshihiro Oyama; Shun Ishiguro; Jun Murakami; Shin Sasaki; Ryo Matsumiya; Osamu Tatebe,,ross2014.txt
-4,2014,paper,Revisiting virtual memory for high performance computing on manycore architectures: a hybrid segmentation kernel approach,Yuki Soma; Balazs Gerofi; Yutaka Ishikawa,,ross2014.txt
-4,2014,paper,PICS: a performance-analysis-based introspective control system to steer parallel applications,Yanhua Sun; Jonathan Lifflander; Laxmikant V. Kalé,,ross2014.txt
-4,2014,paper,VMM emulation of Intel hardware transactional memory,Maciej Swiech; Kyle C. Hale; Peter A. Dinda,,ross2014.txt
-4,2014,paper,Hybrid MPI: a case study on the Xeon Phi platform,Udayanga S. Wickramasinghe; Greg Bronevetsky; Andrew Lumsdaine; Andrew Friedley,,ross2014.txt
-4,2014,paper,mOS: an architecture for extreme-scale operating systems,Robert W. Wisniewski; Todd Inglett; Pardo Keppel; Ravi Murty; Rolf Riesen,,ross2014.txt
-5,2015,keynote,The Machine: An Architecture for Memory-centric Computing,Kimberly Keeton,,ross2015.txt
-5,2015,paper,ANGEL: A Hierarchical Approach to Multi-Objective Online Auto-Tuning,Ray S. Chen; Jeffrey K. Hollingsworth,,ross2015.txt
-5,2015,paper,LIRA: Adaptive Contention-Aware Thread Placement for Parallel Runtime Systems,Alexander Collins; Tim Harris; Murray Cole; Christian Fensch,,ross2015.txt
-5,2015,paper,Exploring the Design Space of Combining Linux with Lightweight Kernels for Extreme Scale Computing,Balazs Gerofi; Masamichi Takagi; Yutaka Ishikawa; Rolf Riesen; Evan Powers; Robert W. Wisniewski,,ross2015.txt
-5,2015,paper,Analyzing System Calls in Multi-OS Hierarchical Environments,Roberto Gioiosa; Robert W. Wisniewski; Ravi Murty; Todd Inglett,,ross2015.txt
-5,2015,paper,System-Level Support for Composition of Applications,Brian Kocoloski; John R. Lange; Hasan Abbasi; David E. Bernholdt; Terry R. Jones; Jai Dayal; Noah Evans; Michael Lang; Jay F. Lofstead; Kevin T. Pedretti; Patrick G. Bridges,,ross2015.txt
-5,2015,paper,Quantifying Scheduling Challenges for Exascale System Software,Oscar H. Mondragon; Patrick G. Bridges; Terry R. Jones,,ross2015.txt
-5,2015,paper,Application Runtime Variability and Power Optimization for Exascale Computers,Allan Porterfield; Robert J. Fowler; Sridutt Bhalachandra; Barry Rountree; Diptorup Deb; Rob Lewis,,ross2015.txt
-5,2015,paper,What is a Lightweight Kernel?,Rolf Riesen; Arthur B. Maccabe; Balazs Gerofi; David N. Lombard; John R. Lange; Kevin T. Pedretti; Kurt B. Ferreira; Michael Lang; Pardo Keppel; Robert W. Wisniewski; Ron Brightwell; Todd Inglett; Yoonho Park; Yutaka Ishikawa,,ross2015.txt
-6,2016,keynote,"A Quest for Unified, Global View Parallel Programming Models for Our Future",Kenjiro Taura,,ross2016.txt
-6,2016,paper,GPUrdma: GPU-side library for high performance networking from GPU kernels,Feras Daoud; Amir Wated; Mark Silberstein,,ross2016.txt
-6,2016,paper,A Cross-Enclave Composition Mechanism for Exascale System Software,Noah Evans; Kevin T. Pedretti; Brian Kocoloski; John R. Lange; Michael Lang; Patrick G. Bridges,,ross2016.txt
-6,2016,paper,A Multi-Kernel Survey for High-Performance Computing,Balazs Gerofi; Yutaka Ishikawa; Rolf Riesen; Robert W. Wisniewski; Yoonho Park; Bryan S. Rosenburg,,ross2016.txt
-6,2016,paper,A Scalable Runtime for the ECOSCALE Heterogeneous Exascale Hardware Platform,Paul Harvey; Konstantin Bakanov; Ivor T. A. Spence; Dimitrios S. Nikolopoulos,,ross2016.txt
-6,2016,paper,Decoupled: Low-Effort Noise-Free Execution on Commodity Systems,Adam Lackorzynski; Carsten Weinhold; Hermann Härtig,,ross2016.txt
-6,2016,paper,HermitCore: A Unikernel for Extreme Scale Computing,Stefan Lankes; Simon Pickartz; Jens Breitbart,,ross2016.txt
-7,2017,keynote,Operating and Runtime Systems Challenges for HPC Systems,Arthur B. Maccabe,,ross2017.txt
-7,2017,paper,Quantitative Evaluation of Intel PEBS Overhead for Online System-Noise Analysis,Soramichi Akiyama; Takahiro Hirofuchi,,ross2017.txt
-7,2017,paper,Scheduling Chapel Tasks with Qthreads on Manycore: A Tale of Two Schedulers,Noah Evans; Stephen L. Olivier; Richard F. Barrett; George Stelle,,ross2017.txt
-7,2017,paper,The Effect of Asymmetric Performance on Asynchronous Task Based Runtimes,Debashis Ganguly; John R. Lange,,ross2017.txt
-7,2017,paper,Toward Full Specialization of the HPC Software Stack: Reconciling Application Containers and Lightweight Multi-kernels,Balazs Gerofi; Rolf Riesen; Robert W. Wisniewski; Yutaka Ishikawa,,ross2017.txt
-7,2017,paper,Jitter-Trace: a low-overhead OS noise tracing tool based on Linux Perf,Nelson Mimura Gonzalez; Alessandro Morari; Fabio Checconi,,ross2017.txt
-7,2017,paper,UNITY: Unified Memory and File Space,Terry R. Jones; Michael J. Brim; Geoffroy Vallée; Benjamin Mayer; Aaron Welch; Tonglin Li; Michael Lang; Latchesar Ionkov; Douglas Otstott; Ada Gavrilovska; Greg Eisenhauer; Thaleia Dimitra Doudali; Pradeep Fernando,,ross2017.txt
-7,2017,paper,Seastar: A Comprehensive Framework for Telemetry Data in HPC Environments,Ole Weidner; Adam Barker; Malcolm P. Atkinson,,ross2017.txt
-8,2018,keynote,"Data Management, In-Situ Workflows and Extreme Scales",Manish Parashar,,ross2018.txt
-8,2018,paper,"How to Make Profit: Exploiting Fluctuating Electricity Prices with Albatross, A Runtime System for Heterogeneous HPC Clusters",Timo Hönig; Christopher Eibel; Adam Wagenhäuser; Maximilian Wagner; Wolfgang Schröder-Preikschat,,ross2018.txt
-8,2018,paper,Is the Heap Manager Important to Many Cores?,Ye Liu; Shinpei Kato; Masato Edahiro,,ross2018.txt
-8,2018,paper,An Implementation of Fast memset() Using Hardware Accelerators,Kishore Pusukuri; Rob Gardner; Jared Smolens,,ross2018.txt
-8,2018,paper,rmalloc() and rpipe(): a uGNI-based Distributed Remote Memory Allocator and Access Library for One-sided Messaging,Udayanga S. Wickramasinghe; Andrew Lumsdaine,,ross2018.txt
-8,2018,paper,Direct-FUSE: Removing the Middleman for High-Performance FUSE File System Support,Yue Zhu; Teng Wang; Kathryn Mohror; Adam Moody; Kento Sato; Muhib Khan; Weikuan Yu,,ross2018.txt
-9,2019,keynote,HPC System Software Enhanced by Source Code Analysis,Jidong Zhai,,ross2019.txt
-9,2019,paper,The Effect of System Utilization on Application Performance Variability,Boyang Li; Sudheer Chunduri; Kevin Harms; Yuping Fan; Zhiling Lan,,ross2019.txt
-9,2019,paper,MCEM: Multi-Level Cooperative Exception Model for HPC Workflows,Stephen Herbein; David Domyancic; Paul Minner; Ignacio Laguna; Rafael Ferreira da Silva; Dong H. Ahn,,ross2019.txt
-9,2019,paper,Asynchronous Abstract Machines: Anti-noise System Software for Many-core Processors,Sebastian Maier; Timo Hönig; Peter Wägemann; Wolfgang Schröder-Preikschat,,ross2019.txt
-9,2019,paper,Towards a Practical Ecosystem of Specialized OS Kernels,Conghao Liu; Kyle C. Hale,,ross2019.txt
-10,2020,paper,Pinpoint the Joules: Unifying Runtime-Support for Energy Measurements on Heterogeneous Systems,Sven Köhler; Benedict Herzog; Timo Hönig; Lukas Wenzel; Max Plauth; Jörg Nolte; Andreas Polze; Wolfgang Schröder-Preikschat,,ross2020.txt
-10,2020,paper,Improving Job Launch Rates in the TaPaSCo FPGA Middleware by Hardware/Software-Co-Design,Carsten Heinz; Jaco A. Hofmann; Lukas Sommer; Andreas Koch,,ross2020.txt
-10,2020,paper,Toward Generalizable Models of I/O Throughput,Mihailo Isakov; Eliakin Del Rosario; Sandeep Madireddy; Prasanna Balaprakash; Philip H. Carns; Robert B. Ross; Michel A. Kinsy,,ross2020.txt
-10,2020,paper,Locality-Aware Scheduling for Scalable Heterogeneous Environments,Alok V. Kamatar; Ryan D. Friese; Roberto Gioiosa,,ross2020.txt
-10,2020,paper,Application-Driven Requirements for Node Resource Management in Next-Generation Systems,Edgar A. León; Balazs Gerofi; Julien Jaeger; Guillaume Mercier; Rolf Riesen; Masamichi Takagi; Brice Goglin,,ross2020.txt
-10,2020,paper,Ch'i: Scaling Microkernel Capabilities in Cache-Incoherent Systems,Yuxin Ren; Gabriel Parmer; Dejan Milojicic,,ross2020.txt
-11,2021,invited,M³: Applying Microkernel-Ideas to Hardware,Nils Asmussen,,ross2021.txt
-11,2021,invited,HPC On The Cloud: Opportunities to Redesign the Supercomputer,Brian Barrett,,ross2021.txt
-11,2021,paper,No Coherence? No Problem! Virtual Shared Memory for MPSoCs,Tobias Langer; Jonas Rabenstein; Timo Hönig; Wolfgang Schröder-Preikschat,,ross2021.txt
-11,2021,paper,Low Overhead Security Isolation using Lightweight Kernels and TEEs,John R. Lange; Nicholas Gordon; Brian Gaines,,ross2021.txt
-11,2021,paper,The Case for an Interwoven Parallel Hardware/Software Stack,Kyle C. Hale; Simone Campanoni; Nikos Hardavellas; Peter A. Dinda,,ross2021.txt
-12,2022,invited,Heterogeneous Serverless Computing,Dejan Milojicic,,ross2022.txt
-12,2022,invited,Federated Function-as-a-Service to Power Distributed Computing Pipelines,Ian Foster,,ross2022.txt
-12,2022,paper,Towards Efficient Oversubscription: On the Cost and Benefit of Event-Based Communication in MPI,Jan Bierbaum; Maksym Planeta; Hermann Härtig,,ross2022.txt
-12,2022,paper,Porting the Kitten Lightweight Kernel Operating System to RISC-V,Nicholas Gordon; Kevin T. Pedretti; John R. Lange,,ross2022.txt
-12,2022,paper,Sequential Task Flow Runtime Model Improvements and Limitations,Yu Pei; George Bosilca; Jack J. Dongarra,,ross2022.txt
-12,2022,paper,Toward Efficient Oversubscription: On the Cost and Benefit of Event-Based Communication in MPI,Jan Bierbaum; Maksym Planeta; Hermann Härtig,,ross2022.txt
-13,2023,panel,Is Accelerator Firmware the New HPC OS? Opportunities and Challenges for the OS/R Research Community,John R. Lange; Giri Chukkapalli; Larry Kaplan; Stefan Lankes; Kevin T. Pedretti; Robert W. Wisniewski,,ross2023.txt
-13,2023,session,Paper Presentations,Kyle C. Hale; Kevin T. Pedretti,,ross2023.txt
-13,2023,paper,RDARuntime: An OS for AI Accelerators,Benjamin Glick; Arjun Sabnis; Renate Kempf; Arnav Goel; Aarti Lalwani; Guoyao Feng; Kiran Ranganath,Paper Presentations,ross2023.txt
-13,2023,paper,GPU Acceleration in Unikernels Using Cricket GPU Virtualization,Niklas Eiling; Martin Kröning; Jonathan Klimt; Philipp Fensch; Stefan Lankes; Antonello Monti,Paper Presentations,ross2023.txt
-13,2023,paper,CARAT KOP: Toward Protecting the Core HPC Kernel from Linux Kernel Modules,Thomas Filipiuk; Nick Wanninger; Nadharm Dhiantravan; Carson Surmeier; Alex Bernat; Peter Dinda,Paper Presentations,ross2023.txt
-13,2023,paper,Fine-Grained Accelerator Partitioning for Machine Learning and Scientific Computing in Function as a Service Platform,Aditya Dhakal; Philipp Raith; Logan Ward; Rolando P. Hong Enriquez; Gourav Rattihalli; Kyle Chard; Ian Foster; Dejan Milojicic,Paper Presentations,ross2023.txt
-13,2023,paper,Analysis and Characterization of Performance Variability for OpenMP Runtime,Minyu Cui; Nikela Papadopoulou; Miquel Pericas,Paper Presentations,ross2023.txt
-14,2025,invited,State-of-the-Art Communication Software for Supercomputers and Its Applications,Jeff Hammond,,ross2025.txt
-14,2025,invited,Multikernel: Kernel-to-Kernel Isolation with Elastic Resource Management,Cong Wang,,ross2025.txt
-14,2025,paper,Extending the C++ Execution Control Library to Support Dynamic Parallel Runtime Systems,Ian Henriksen; Jan Ciesko; Stephen L. Olivier,,ross2025.txt
-14,2025,paper,Assessing Page Reclamation Mechanisms for Linux,Shaochang Liu; Jie Ren,,ross2025.txt
-14,2025,paper,Reproducible Performance Evaluation of OpenMP and SYCL Workloads under Noise Injection,Christoffer Persson; Mathias Pretot; Minyu Cui; Miquel Pericas,,ross2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2011,keynote,Why nobody should care about operating systems for exascale,Ron Brightwell,,,ross2011.txt
+1,2011,paper,Design and implementation of parallel file aggregation mechanism,Jun Kato; Yutaka Ishikawa,,,ross2011.txt
+1,2011,paper,A light-weight virtual machine monitor for Blue Gene/P,Jan Stoess; Jonathan Appavoo; Udo Steinberg; Amos Waterland; Volkmar Uhlig; Jens Kehne,,,ross2011.txt
+1,2011,paper,Scheduling task parallelism on multi-socket multicore systems,Stephen L. Olivier; Allan Porterfield; Kyle B. Wheeler; Jan F. Prins,,,ross2011.txt
+1,2011,paper,"Extending and benchmarking the ""Big Memory"" implementation on Blue Gene/P Linux",Kazutomo Yoshii; Harish Naik; Chenjie Yu; Pete Beckman,,,ross2011.txt
+1,2011,paper,Fault oblivious eXascale whitepaper,Ronald G. Minnich; Curtis L. Janssen; Sriram Krishnamoorthy; Andres Marquez; Maya B. Gokhale; P. Sadayappan; Eric Van Hensbergen; Jim McKie; Jonathan Appavoo,,,ross2011.txt
+1,2011,paper,Brasil: basic resource aggregation system infrastructure layer,Eric Van Hensbergen; Pravin Shinde; Noah Evans,,,ross2011.txt
+1,2011,paper,A multi-level scalable startup for parallel applications,Abhishek Gupta; Gengbin Zheng; Laxmikant V. Kalé,,,ross2011.txt
+1,2011,paper,Linux kernel co-scheduling for bulk synchronous parallel applications,Terry Jones,,,ross2011.txt
+1,2011,paper,VM-based slack emulation of large-scale systems,Patrick G. Bridges; Dorian Arnold; Kevin T. Pedretti,,,ross2011.txt
+1,2011,paper,FINAL: flexible and scalable composition of file system name spaces,Michael J. Brim; Barton P. Miller; Vic Zandy,,,ross2011.txt
+2,2012,keynote,Supercomputing operating systems: a naive view from over the fence,Timothy Roscoe,,,ross2012.txt
+2,2012,paper,Stepping towards noiseless Linux environment,Hakan Akkan; Michael Lang; Lorie M. Liebrock,,,ross2012.txt
+2,2012,paper,Evaluating operating system vulnerability to memory errors,Kurt B. Ferreira; Kevin T. Pedretti; Ron Brightwell; Patrick G. Bridges; David Fiala; Frank Mueller,,,ross2012.txt
+2,2012,paper,I/O threads to reduce checkpoint blocking for an electromagnetics solver on Blue Gene/P and Cray XK6,Jing Fu; Robert Latham; Misun Min; Christopher D. Carothers,,,ross2012.txt
+2,2012,paper,Integrated in-system storage architecture for high performance computing,Dries Kimpe; Kathryn Mohror; Adam Moody; Brian Van Essen; Maya B. Gokhale; Robert B. Ross; Bronis R. de Supinski,,,ross2012.txt
+2,2012,paper,Better than native: using virtualization to improve compute node performance,Brian Kocoloski; John R. Lange,,,ross2012.txt
+2,2012,paper,Optimizing latency and throughput for spawning processes on massively multicore processors,Abhishek Kulkarni; Andrew Lumsdaine; Michael Lang; Latchesar Ionkov,,,ross2012.txt
+2,2012,paper,Node-based memory management for scalable NUMA architectures,Stefan Lankes; Thomas Bemmerl; Thomas Roehl; Christian Terboven,,,ross2012.txt
+2,2012,paper,A file I/O system for many-core based clusters,Yuki Matsuo; Taku Shimosawa; Yutaka Ishikawa,,,ross2012.txt
+2,2012,paper,A design of hybrid operating system for a parallel computer with multi-core and many-core processors,Mikiko Sato; Go Fukazawa; Kiyohiko Nagamine; Ryuichi Sakamoto; Mitaro Namiki; Kazumi Yoshinaga; Yuichi Tsujita; Atsushi Hori; Yutaka Ishikawa,,,ross2012.txt
+2,2012,paper,The RAMDISK storage accelerator: a method of accelerating I/O performance on HPC systems using RAMDISKs,Tim Wickberg; Christopher D. Carothers,,,ross2012.txt
+3,2013,keynote,Characteristics of adaptive runtime systems in HPC,Laxmikant V. Kalé,,,ross2013.txt
+3,2013,paper,Transparently consistent asynchronous shared memory,Hakan Akkan; Latchesar Ionkov; Michael Lang,,,ross2013.txt
+3,2013,paper,Hobbes: composition and virtualization as the foundations of an extreme-scale OS/R,Ron Brightwell; Ron A. Oldfield; Arthur B. Maccabe; David E. Bernholdt,,,ross2013.txt
+3,2013,paper,Data deduplication in a hybrid architecture for improving write performance,Chao Chen; Jonathan Bastnagel; Yong Chen,,,ross2013.txt
+3,2013,paper,An early prototype of an autonomic performance environment for exascale,Kevin A. Huck; Sameer Shende; Allen D. Malony; Hartmut Kaiser; Allan Porterfield; Robert J. Fowler; Ron Brightwell,,,ross2013.txt
+3,2013,paper,Enabling accurate power profiling of HPC applications on exascale systems,Gokcen Kestor; Roberto Gioiosa; Darren J. Kerbyson; Adolfy Hoisie,,,ross2013.txt
+3,2013,paper,Evaluating the feasibility of using memory content similarity to improve system resilience,Scott Levy; Patrick G. Bridges; Kurt B. Ferreira; Aidan P. Thompson; Christian R. Trott,,,ross2013.txt
+3,2013,paper,Memory-conscious collective I/O for extreme scale HPC systems,Yin Lu; Yong Chen; Yu Zhuang; Rajeev Thakur,,,ross2013.txt
+3,2013,paper,Design and implementation of a customizable work stealing scheduler,Jun Nakashima; Sho Nakatani; Kenjiro Taura,,,ross2013.txt
+3,2013,paper,A gossip-based approach to exascale system services,Philip Soltero; Patrick G. Bridges; Dorian C. Arnold; Michael Lang,,,ross2013.txt
+4,2014,keynote,Building blocks for an exa-scale operating system,Hermann Härtig,,,ross2014.txt
+4,2014,paper,An evaluation of BitTorrent's performance in HPC environments,Matthew G. F. Dosanjh; Patrick G. Bridges; Suzanne M. Kelly; James H. Laros III; Courtenay T. Vaughan,,,ross2014.txt
+4,2014,paper,Automatic SMT threading for OpenMP applications on the Intel Xeon Phi co-processor,Wim Heirman; Trevor E. Carlson; Kenzo Van Craeynest; Ibrahim Hur; Aamer Jaleel; Lieven Eeckhout,,,ross2014.txt
+4,2014,paper,Overhead of a decentralized gossip algorithm on the performance of HPC applications,Ely Levy; Amnon Barak; Amnon Shiloh; Matthias Lieber; Carsten Weinhold; Hermann Härtig,,,ross2014.txt
+4,2014,paper,Reduction of operating system jitter caused by page reclaim,Yoshihiro Oyama; Shun Ishiguro; Jun Murakami; Shin Sasaki; Ryo Matsumiya; Osamu Tatebe,,,ross2014.txt
+4,2014,paper,Revisiting virtual memory for high performance computing on manycore architectures: a hybrid segmentation kernel approach,Yuki Soma; Balazs Gerofi; Yutaka Ishikawa,,,ross2014.txt
+4,2014,paper,PICS: a performance-analysis-based introspective control system to steer parallel applications,Yanhua Sun; Jonathan Lifflander; Laxmikant V. Kalé,,,ross2014.txt
+4,2014,paper,VMM emulation of Intel hardware transactional memory,Maciej Swiech; Kyle C. Hale; Peter A. Dinda,,,ross2014.txt
+4,2014,paper,Hybrid MPI: a case study on the Xeon Phi platform,Udayanga S. Wickramasinghe; Greg Bronevetsky; Andrew Lumsdaine; Andrew Friedley,,,ross2014.txt
+4,2014,paper,mOS: an architecture for extreme-scale operating systems,Robert W. Wisniewski; Todd Inglett; Pardo Keppel; Ravi Murty; Rolf Riesen,,,ross2014.txt
+5,2015,keynote,The Machine: An Architecture for Memory-centric Computing,Kimberly Keeton,,,ross2015.txt
+5,2015,paper,ANGEL: A Hierarchical Approach to Multi-Objective Online Auto-Tuning,Ray S. Chen; Jeffrey K. Hollingsworth,,,ross2015.txt
+5,2015,paper,LIRA: Adaptive Contention-Aware Thread Placement for Parallel Runtime Systems,Alexander Collins; Tim Harris; Murray Cole; Christian Fensch,,,ross2015.txt
+5,2015,paper,Exploring the Design Space of Combining Linux with Lightweight Kernels for Extreme Scale Computing,Balazs Gerofi; Masamichi Takagi; Yutaka Ishikawa; Rolf Riesen; Evan Powers; Robert W. Wisniewski,,,ross2015.txt
+5,2015,paper,Analyzing System Calls in Multi-OS Hierarchical Environments,Roberto Gioiosa; Robert W. Wisniewski; Ravi Murty; Todd Inglett,,,ross2015.txt
+5,2015,paper,System-Level Support for Composition of Applications,Brian Kocoloski; John R. Lange; Hasan Abbasi; David E. Bernholdt; Terry R. Jones; Jai Dayal; Noah Evans; Michael Lang; Jay F. Lofstead; Kevin T. Pedretti; Patrick G. Bridges,,,ross2015.txt
+5,2015,paper,Quantifying Scheduling Challenges for Exascale System Software,Oscar H. Mondragon; Patrick G. Bridges; Terry R. Jones,,,ross2015.txt
+5,2015,paper,Application Runtime Variability and Power Optimization for Exascale Computers,Allan Porterfield; Robert J. Fowler; Sridutt Bhalachandra; Barry Rountree; Diptorup Deb; Rob Lewis,,,ross2015.txt
+5,2015,paper,What is a Lightweight Kernel?,Rolf Riesen; Arthur B. Maccabe; Balazs Gerofi; David N. Lombard; John R. Lange; Kevin T. Pedretti; Kurt B. Ferreira; Michael Lang; Pardo Keppel; Robert W. Wisniewski; Ron Brightwell; Todd Inglett; Yoonho Park; Yutaka Ishikawa,,,ross2015.txt
+6,2016,keynote,"A Quest for Unified, Global View Parallel Programming Models for Our Future",Kenjiro Taura,,,ross2016.txt
+6,2016,paper,GPUrdma: GPU-side library for high performance networking from GPU kernels,Feras Daoud; Amir Wated; Mark Silberstein,,,ross2016.txt
+6,2016,paper,A Cross-Enclave Composition Mechanism for Exascale System Software,Noah Evans; Kevin T. Pedretti; Brian Kocoloski; John R. Lange; Michael Lang; Patrick G. Bridges,,,ross2016.txt
+6,2016,paper,A Multi-Kernel Survey for High-Performance Computing,Balazs Gerofi; Yutaka Ishikawa; Rolf Riesen; Robert W. Wisniewski; Yoonho Park; Bryan S. Rosenburg,,,ross2016.txt
+6,2016,paper,A Scalable Runtime for the ECOSCALE Heterogeneous Exascale Hardware Platform,Paul Harvey; Konstantin Bakanov; Ivor T. A. Spence; Dimitrios S. Nikolopoulos,,,ross2016.txt
+6,2016,paper,Decoupled: Low-Effort Noise-Free Execution on Commodity Systems,Adam Lackorzynski; Carsten Weinhold; Hermann Härtig,,,ross2016.txt
+6,2016,paper,HermitCore: A Unikernel for Extreme Scale Computing,Stefan Lankes; Simon Pickartz; Jens Breitbart,,,ross2016.txt
+7,2017,keynote,Operating and Runtime Systems Challenges for HPC Systems,Arthur B. Maccabe,,,ross2017.txt
+7,2017,paper,Quantitative Evaluation of Intel PEBS Overhead for Online System-Noise Analysis,Soramichi Akiyama; Takahiro Hirofuchi,,,ross2017.txt
+7,2017,paper,Scheduling Chapel Tasks with Qthreads on Manycore: A Tale of Two Schedulers,Noah Evans; Stephen L. Olivier; Richard F. Barrett; George Stelle,,,ross2017.txt
+7,2017,paper,The Effect of Asymmetric Performance on Asynchronous Task Based Runtimes,Debashis Ganguly; John R. Lange,,,ross2017.txt
+7,2017,paper,Toward Full Specialization of the HPC Software Stack: Reconciling Application Containers and Lightweight Multi-kernels,Balazs Gerofi; Rolf Riesen; Robert W. Wisniewski; Yutaka Ishikawa,,,ross2017.txt
+7,2017,paper,Jitter-Trace: a low-overhead OS noise tracing tool based on Linux Perf,Nelson Mimura Gonzalez; Alessandro Morari; Fabio Checconi,,,ross2017.txt
+7,2017,paper,UNITY: Unified Memory and File Space,Terry R. Jones; Michael J. Brim; Geoffroy Vallée; Benjamin Mayer; Aaron Welch; Tonglin Li; Michael Lang; Latchesar Ionkov; Douglas Otstott; Ada Gavrilovska; Greg Eisenhauer; Thaleia Dimitra Doudali; Pradeep Fernando,,,ross2017.txt
+7,2017,paper,Seastar: A Comprehensive Framework for Telemetry Data in HPC Environments,Ole Weidner; Adam Barker; Malcolm P. Atkinson,,,ross2017.txt
+8,2018,keynote,"Data Management, In-Situ Workflows and Extreme Scales",Manish Parashar,,,ross2018.txt
+8,2018,paper,"How to Make Profit: Exploiting Fluctuating Electricity Prices with Albatross, A Runtime System for Heterogeneous HPC Clusters",Timo Hönig; Christopher Eibel; Adam Wagenhäuser; Maximilian Wagner; Wolfgang Schröder-Preikschat,,,ross2018.txt
+8,2018,paper,Is the Heap Manager Important to Many Cores?,Ye Liu; Shinpei Kato; Masato Edahiro,,,ross2018.txt
+8,2018,paper,An Implementation of Fast memset() Using Hardware Accelerators,Kishore Pusukuri; Rob Gardner; Jared Smolens,,,ross2018.txt
+8,2018,paper,rmalloc() and rpipe(): a uGNI-based Distributed Remote Memory Allocator and Access Library for One-sided Messaging,Udayanga S. Wickramasinghe; Andrew Lumsdaine,,,ross2018.txt
+8,2018,paper,Direct-FUSE: Removing the Middleman for High-Performance FUSE File System Support,Yue Zhu; Teng Wang; Kathryn Mohror; Adam Moody; Kento Sato; Muhib Khan; Weikuan Yu,,,ross2018.txt
+9,2019,keynote,HPC System Software Enhanced by Source Code Analysis,Jidong Zhai,,,ross2019.txt
+9,2019,paper,The Effect of System Utilization on Application Performance Variability,Boyang Li; Sudheer Chunduri; Kevin Harms; Yuping Fan; Zhiling Lan,,,ross2019.txt
+9,2019,paper,MCEM: Multi-Level Cooperative Exception Model for HPC Workflows,Stephen Herbein; David Domyancic; Paul Minner; Ignacio Laguna; Rafael Ferreira da Silva; Dong H. Ahn,,,ross2019.txt
+9,2019,paper,Asynchronous Abstract Machines: Anti-noise System Software for Many-core Processors,Sebastian Maier; Timo Hönig; Peter Wägemann; Wolfgang Schröder-Preikschat,,,ross2019.txt
+9,2019,paper,Towards a Practical Ecosystem of Specialized OS Kernels,Conghao Liu; Kyle C. Hale,,,ross2019.txt
+10,2020,paper,Pinpoint the Joules: Unifying Runtime-Support for Energy Measurements on Heterogeneous Systems,Sven Köhler; Benedict Herzog; Timo Hönig; Lukas Wenzel; Max Plauth; Jörg Nolte; Andreas Polze; Wolfgang Schröder-Preikschat,,,ross2020.txt
+10,2020,paper,Improving Job Launch Rates in the TaPaSCo FPGA Middleware by Hardware/Software-Co-Design,Carsten Heinz; Jaco A. Hofmann; Lukas Sommer; Andreas Koch,,,ross2020.txt
+10,2020,paper,Toward Generalizable Models of I/O Throughput,Mihailo Isakov; Eliakin Del Rosario; Sandeep Madireddy; Prasanna Balaprakash; Philip H. Carns; Robert B. Ross; Michel A. Kinsy,,,ross2020.txt
+10,2020,paper,Locality-Aware Scheduling for Scalable Heterogeneous Environments,Alok V. Kamatar; Ryan D. Friese; Roberto Gioiosa,,,ross2020.txt
+10,2020,paper,Application-Driven Requirements for Node Resource Management in Next-Generation Systems,Edgar A. León; Balazs Gerofi; Julien Jaeger; Guillaume Mercier; Rolf Riesen; Masamichi Takagi; Brice Goglin,,,ross2020.txt
+10,2020,paper,Ch'i: Scaling Microkernel Capabilities in Cache-Incoherent Systems,Yuxin Ren; Gabriel Parmer; Dejan Milojicic,,,ross2020.txt
+11,2021,invited,M³: Applying Microkernel-Ideas to Hardware,Nils Asmussen,,,ross2021.txt
+11,2021,invited,HPC On The Cloud: Opportunities to Redesign the Supercomputer,Brian Barrett,,,ross2021.txt
+11,2021,paper,No Coherence? No Problem! Virtual Shared Memory for MPSoCs,Tobias Langer; Jonas Rabenstein; Timo Hönig; Wolfgang Schröder-Preikschat,,,ross2021.txt
+11,2021,paper,Low Overhead Security Isolation using Lightweight Kernels and TEEs,John R. Lange; Nicholas Gordon; Brian Gaines,,,ross2021.txt
+11,2021,paper,The Case for an Interwoven Parallel Hardware/Software Stack,Kyle C. Hale; Simone Campanoni; Nikos Hardavellas; Peter A. Dinda,,,ross2021.txt
+12,2022,invited,Heterogeneous Serverless Computing,Dejan Milojicic,,,ross2022.txt
+12,2022,invited,Federated Function-as-a-Service to Power Distributed Computing Pipelines,Ian Foster,,,ross2022.txt
+12,2022,paper,Towards Efficient Oversubscription: On the Cost and Benefit of Event-Based Communication in MPI,Jan Bierbaum; Maksym Planeta; Hermann Härtig,,,ross2022.txt
+12,2022,paper,Porting the Kitten Lightweight Kernel Operating System to RISC-V,Nicholas Gordon; Kevin T. Pedretti; John R. Lange,,,ross2022.txt
+12,2022,paper,Sequential Task Flow Runtime Model Improvements and Limitations,Yu Pei; George Bosilca; Jack J. Dongarra,,,ross2022.txt
+12,2022,paper,Toward Efficient Oversubscription: On the Cost and Benefit of Event-Based Communication in MPI,Jan Bierbaum; Maksym Planeta; Hermann Härtig,,,ross2022.txt
+13,2023,panel,Is Accelerator Firmware the New HPC OS? Opportunities and Challenges for the OS/R Research Community,John R. Lange; Giri Chukkapalli; Larry Kaplan; Stefan Lankes; Kevin T. Pedretti; Robert W. Wisniewski,,,ross2023.txt
+13,2023,session,Paper Presentations,Kyle C. Hale; Kevin T. Pedretti,,,ross2023.txt
+13,2023,paper,RDARuntime: An OS for AI Accelerators,Benjamin Glick; Arjun Sabnis; Renate Kempf; Arnav Goel; Aarti Lalwani; Guoyao Feng; Kiran Ranganath,Paper Presentations,,ross2023.txt
+13,2023,paper,GPU Acceleration in Unikernels Using Cricket GPU Virtualization,Niklas Eiling; Martin Kröning; Jonathan Klimt; Philipp Fensch; Stefan Lankes; Antonello Monti,Paper Presentations,,ross2023.txt
+13,2023,paper,CARAT KOP: Toward Protecting the Core HPC Kernel from Linux Kernel Modules,Thomas Filipiuk; Nick Wanninger; Nadharm Dhiantravan; Carson Surmeier; Alex Bernat; Peter Dinda,Paper Presentations,,ross2023.txt
+13,2023,paper,Fine-Grained Accelerator Partitioning for Machine Learning and Scientific Computing in Function as a Service Platform,Aditya Dhakal; Philipp Raith; Logan Ward; Rolando P. Hong Enriquez; Gourav Rattihalli; Kyle Chard; Ian Foster; Dejan Milojicic,Paper Presentations,,ross2023.txt
+13,2023,paper,Analysis and Characterization of Performance Variability for OpenMP Runtime,Minyu Cui; Nikela Papadopoulou; Miquel Pericas,Paper Presentations,,ross2023.txt
+14,2025,invited,State-of-the-Art Communication Software for Supercomputers and Its Applications,Jeff Hammond,,,ross2025.txt
+14,2025,invited,Multikernel: Kernel-to-Kernel Isolation with Elastic Resource Management,Cong Wang,,,ross2025.txt
+14,2025,paper,Extending the C++ Execution Control Library to Support Dynamic Parallel Runtime Systems,Ian Henriksen; Jan Ciesko; Stephen L. Olivier,,,ross2025.txt
+14,2025,paper,Assessing Page Reclamation Mechanisms for Linux,Shaochang Liu; Jie Ren,,,ross2025.txt
+14,2025,paper,Reproducible Performance Evaluation of OpenMP and SYCL Workloads under Noise Injection,Christoffer Persson; Mathias Pretot; Minyu Cui; Miquel Pericas,,,ross2025.txt
