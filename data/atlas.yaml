@@ -3,8 +3,8 @@ id: ross
 short: "ROSS"
 name: "International Workshop on Runtime and Operating Systems for Supercomputers"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ROSS_atlas
-site: https://zebozebo702.github.io/ROSS_atlas/
+repo: https://github.com/ATLAS-science/ROSS_atlas
+site: https://atlas-science.github.io/ROSS_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at ROSS, the International Workshop on Runtime and Operating Systems for Supercomputers:
   a workshop on operating systems and runtime systems for supercomputers. It began in 2011 with ICS (2011-2014), met with HPDC in 2015-2019, and has met with SC since 2020 (none in 2024).

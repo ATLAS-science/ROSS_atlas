@@ -1,6 +1,6 @@
 # ROSS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/ROSS_atlas/**
+**Open the atlas: https://atlas-science.github.io/ROSS_atlas/**
 
 A map of the people of **ROSS, the International Workshop on Runtime and Operating Systems for Supercomputers**: a workshop on operating systems and runtime systems for supercomputers.
 
